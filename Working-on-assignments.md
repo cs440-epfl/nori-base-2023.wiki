@@ -26,7 +26,7 @@ This will give you access to the base code and create a private repository where
 
 This will clone an empty repository. To get the base code for the assignments, you will need to
 1. **Only once**: add the base repository as a new "remote":  
-`git remote add upstream https://github.com/cs440-epfl/nori-base-2022.git`  (or using the SSH variant).
+`git remote add upstream https://github.com/cs440-epfl/nori-base-2023.git`  (or using the SSH variant).
 2. **Pull the code from the base repository**: `git pull upstream master`
 
 The second command will also have to be run to pull changes to the base repository (e.g. code related to new homeworks). 
@@ -63,13 +63,13 @@ For convenience, we ask you to submit a direct link to the state of your report 
 1. Open your repository on the GitHub web interface. 
 2. Navigate to your report: `results` > `homework-<assignment number>` > `report.html`
 3. Press the `y` key on your keyboard. Note that the URL now has the form:  
-`https://github.com/cs440-epfl/cs440-2022-<username>/blob/<the commit identifier>/results/homework-<assignment-number>/report.html`
+`https://github.com/cs440-epfl/cs440-2023-<username>/blob/<the commit identifier>/results/homework-<assignment-number>/report.html`
 4. Copy this URL and submit it on the Moodle homework page.
 
 Note that the following **cannot** be accepted, as they do not uniquely identify a specific state:
 
-- ❌   A link to a branch or tag: `https://github.com/cs440-epfl/cs440-2022-<username>/blob/master/results/homework-1/report.html`
-- ❌   A link to the base repository: `https://github.com/cs440-epfl/nori-base-2022/blob/17f31bff65f3476ec3f94685b68ddafeca92b431/results/homework-1/report.html`
+- ❌   A link to a branch or tag: `https://github.com/cs440-epfl/cs440-2023-<username>/blob/master/results/homework-1/report.html`
+- ❌   A link to the base repository: `https://github.com/cs440-epfl/nori-base-2023/blob/17f31bff65f3476ec3f94685b68ddafeca92b431/results/homework-1/report.html`
 - ❌   A link to a specific state, but that is later overwritten and so results in a 404. You need to be extra-careful to **never rewrite the repository's history** after a submission, at the risk of loosing your submission and getting zero points.
 
 ![Screencap of the submission link process](https://user-images.githubusercontent.com/5563370/36505684-90ce70f8-1754-11e8-926e-c24e9f510302.gif)
@@ -77,4 +77,4 @@ Note that the following **cannot** be accepted, as they do not uniquely identify
 
 ---
 
-👏 You're all set! Please continue with [the next tutorial](https://github.com/cs440-epfl/nori-base-2022/wiki/Continuous-Integration) to receive continuous, automatic feedback on your implementation.
+👏 You're all set! Please continue with [the next tutorial](https://github.com/cs440-epfl/nori-base-2023/wiki/Continuous-Integration) to receive continuous, automatic feedback on your implementation.
