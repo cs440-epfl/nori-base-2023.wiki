@@ -1,1 +1,2 @@
-Welcome to the nori-base-2023 wiki!
+1. [Working on assignments](https://github.com/cs440-epfl/nori-base-2023/wiki/Working-on-assignments)
+2. [Continuous integration](https://github.com/cs440-epfl/nori-base-2023/wiki/Continuous-Integration)
